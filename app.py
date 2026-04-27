@@ -20,6 +20,7 @@ employee_list = [
 ]
 @app.route('/')
 def index():
+    print("test)
     return render_template('temp.html',employees=employee_list)
 
 @app.route('/generate-pdf')
